@@ -19,8 +19,7 @@ Once downloaded, the pdfs were iterated through, searching for matches of keywor
 ## Results
 The results pointed to the various mentions of the keywords in city land use planning meetings. Some results were helpful while others were redundant or off-topic (related to other data).
 
-Results that directly tracked discussions, presentations, or statute ammenments on datacenters were the most helpful, and could be vital to building a story on how local governments handle datacenters, versus how communities respond to those choices. Little to now community response was tracked in the data. But this approach could be used in other communities or for longer periods of time. 
-
+Results that directly tracked discussions, presentations, or statute ammenments on datacenters were the most helpful, and could be vital to building a story on how local governments handle datacenters, versus how communities respond to those choices. Little on community response was tracked in the data. But this approach could be used in other communities or for longer periods of time. 
 
 
 
